@@ -10,7 +10,7 @@ async function tiktokCommand(sock, from, msg, q) {
         }
         const res = await axios.get(`https://tikwm.com/api/?url=${q}`);
         const videoUrl = res.data.data.play;
-        await sock.sendMessage(from, { video: { url: videoUrl }, caption: "✅ TIKTOK DOWNLOADED BY OLD-STUDIO-MD" }, { quoted: msg });
+        await sock.sendMessage(from, { video: { url: videoUrl }, caption: "✅ TIKTOK DOWNLOADED BY KHURSHEED-MD-69" }, { quoted: msg });
     } catch (e) {
         await sock.sendMessage(from, { text: "❌ Error downloading TikTok." }, { quoted: msg });
     }
